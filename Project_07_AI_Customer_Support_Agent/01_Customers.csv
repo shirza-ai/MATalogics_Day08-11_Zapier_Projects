@@ -1,0 +1,6 @@
+tables_record_id,tables_created_at,tables_updated_at,Customer ID,Name,Email,Plan,Subscription Status
+01MAWKQAPVQ44R5X74NRZ7XBQD,2026-12-27T20:40:25.051000+00:00,2026-12-27T20:40:25.050793+00:00,C-001,Ayesha Khan,ayesha.khan@example.com,Premium,Active
+01MAWKQAPVQ44R5X74NRZ7XBQE,2026-12-27T20:40:25.051000+00:00,2026-12-27T20:40:25.050793+00:00,C-002,Ali Ahmed,ali.ahmed@example.com,Basic,Active
+01MAWKQAPVQ44R5X74NRZ7XBQF,2026-12-27T20:40:25.051000+00:00,2026-12-27T20:40:25.050793+00:00,C-003,Sara Malik,sara.malik@example.com,Standard,Cancelled
+01MAWKQAPVQ44R5X74NRZ7XBQG,2026-12-27T20:40:25.051000+00:00,2026-12-27T20:40:25.050793+00:00,C-004,Hamza Khan,hamza.khan@example.com,Premium,Expired
+01MAWKQAPVQ44R5X74NRZ7XBQH,2026-12-27T20:40:25.051000+00:00,2026-12-27T20:40:25.050793+00:00,C-005,Nimra Shah,nimra.shah@example.com,Standard,Active
