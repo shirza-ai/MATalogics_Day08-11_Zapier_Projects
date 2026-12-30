@@ -1,0 +1,11 @@
+tables_record_id,tables_created_at,tables_updated_at,Ticket ID,Customer,Issue,Priority,Status,Created Date,Assigned To,Escalation Status
+01MB1MXHKSYP499EQ0X5HN8G5P,2026-12-29T19:37:29.465000+00:00,2026-12-30T09:33:45.621733+00:00,S-001,SkyLink Aviation,System integration failure; customer-facing service unavailable.,Critical,Open,12/27/26,Aliya,Escalated
+01MB1MXHKSYP499EQ0X5HN8G5Q,2026-12-29T19:37:29.465000+00:00,2026-12-30T09:33:48.658403+00:00,S-002,SkyLink Aviation,Repeated synchronization errors affecting operational reporting.,High,In Progress,12/26/26,Aliya,Escalated
+01MB1MXHKSYP499EQ0X5HN8G5R,2026-12-29T19:37:29.465000+00:00,2026-12-30T09:33:51.801638+00:00,S-003,Foodies Cafe,Service dashboard not updating; order reporting delayed.,High,Open,12/27/26,Maria,Escalated
+01MB1MXHKSYP499EQ0X5HN8G5S,2026-12-29T19:37:29.465000+00:00,2026-12-29T19:37:29.464853+00:00,S-004,Bright Academy,User access request resolved and verified.,Medium,Resolved,12/28/26,Aliya,Not Required
+01MB1MXHKSYP499EQ0X5HN8G5T,2026-12-29T19:37:29.465000+00:00,2026-12-29T19:37:29.464853+00:00,S-005,FreshMart Grocery Store,Request for invoice clarification; no financial changes requested.,Low,Resolved,12/24/26,Aliya,Not Required
+01MB1MXHKSYP499EQ0X5HN8G5V,2026-12-29T19:37:29.465000+00:00,2026-12-29T19:37:29.464853+00:00,S-006,FreshMart Grocery Store,Product catalog sync questions during onboarding.,Medium,In Progress,12/29/26,Maria,Not Required
+01MB1MXHKSYP499EQ0X5HN8G5W,2026-12-29T19:37:29.465000+00:00,2026-12-29T19:37:29.464853+00:00,S-007,CloudFlow,User permission review required; existing service remains available.,Medium,Open,12/29/26,Aliya,Not Required
+01MB1MXHKTQBDRAZPJC2G0XYF2,2026-12-29T19:37:29.466000+00:00,2026-12-29T19:37:29.464853+00:00,S-008,CloudFlow,Historical CRM record import failed; retry completed successfully.,High,Resolved,12/25/26,Zoya,Not Required
+01MB1MXHKTQBDRAZPJC2G0XYF3,2026-12-29T19:37:29.466000+00:00,2026-12-29T19:37:29.464853+00:00,S-009,Foodies Cafe,Scheduled service report required clarification; customer confirmed resolution.,Low,Resolved,12/26/26,Maria,Not Required
+01MB1MXHKTQBDRAZPJC2G0XYF4,2026-12-29T19:37:29.466000+00:00,2026-12-29T19:37:29.464853+00:00,S-010,Bright Academy,Request for service usage guide; no service disruption.,Low,Open,12/29/26,Aliya,Not Required
